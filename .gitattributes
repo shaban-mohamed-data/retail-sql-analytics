@@ -1,3 +1,5 @@
-dashboard/index.html linguist-generated=true
-charts/*.png linguist-detectable=false
-outputs/*.csv linguist-detectable=false
+dashboard/index.html -linguist-detectable
+charts/*.png -linguist-detectable
+outputs/*.csv -linguist-detectable
+*.sql linguist-detectable
+*.py linguist-detectable
