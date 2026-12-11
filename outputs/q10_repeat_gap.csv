@@ -1,0 +1,6 @@
+metric,gap_days
+p25,7.0
+median,25.0
+p75,62.0
+p90,136.0
+repeat orders measured,30742

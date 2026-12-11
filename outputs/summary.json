@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-12-11 18:22:53",
+  "queries": {
+    "q01_monthly_revenue": {
+      "rows": 25,
+      "seconds": 0.772,
+      "columns": [
+        "ym",
+        "revenue",
+        "orders",
+        "customers",
+        "avg_order_value",
+        "mom_pct",
+        "yoy_pct"
+      ]
+    },
+    "q02_running_total": {
+      "rows": 25,
+      "seconds": 0.498,
+      "columns": [
+        "ym",
+        "revenue",
+        "running_revenue",
+        "share_of_total_pct"
+      ]
+    },
+    "q03_rfm": {
+      "rows": 6,
+      "seconds": 0.291,
+      "columns": [
+        "segment",
+        "customers",
+        "customer_share_pct",
+        "revenue",
+        "revenue_share_pct",
+        "avg_lifetime_value",
+        "avg_orders",
+        "avg_days_since_order"
+      ]
+    },
+    "q04_customer_pareto": {
+      "rows": 20,
+      "seconds": 0.474,
+      "columns": [
+        "revenue_rank",
+        "customer_id",
+        "country",
+        "orders",
+        "revenue",
+        "cumulative_share_pct"
+      ]
+    },
+    "q05_cohort_retention": {
+      "rows": 247,
+      "seconds": 1.324,
+      "columns": [
+        "cohort_month",
+        "month_number",
+        "active_customers",
+        "cohort_size",
+        "retention_pct"
+      ]
+    },
+    "q06_product_abc": {
+      "rows": 4878,
+      "seconds": 0.766,
+      "columns": [
+        "stock_code",
+        "description",
+        "units",
+        "orders",
+        "revenue",
+        "cumulative_share_pct",
+        "abc_class"
+      ]
+    },
+    "q07_country_rank": {
+      "rows": 43,
+      "seconds": 0.658,
+      "columns": [
+        "country_rank",
+        "country",
+        "revenue",
+        "orders",
+        "customers",
+        "avg_order_value",
+        "revenue_share_pct"
+      ]
+    },
+    "q08_hour_weekday": {
+      "rows": 85,
+      "seconds": 1.149,
+      "columns": [
+        "weekday",
+        "weekday_num",
+        "hour",
+        "orders",
+        "revenue"
+      ]
+    },
+    "q09_basket": {
+      "rows": 6,
+      "seconds": 0.391,
+      "columns": [
+        "basket_bucket",
+        "orders",
+        "order_share_pct",
+        "avg_products",
+        "avg_units",
+        "avg_value",
+        "revenue"
+      ]
+    },
+    "q10_repeat_gap": {
+      "rows": 5,
+      "seconds": 0.518,
+      "columns": [
+        "metric",
+        "gap_days"
+      ]
+    },
+    "q11_new_vs_returning": {
+      "rows": 25,
+      "seconds": 1.29,
+      "columns": [
+        "ym",
+        "new_revenue",
+        "returning_revenue",
+        "new_customers",
+        "returning_customers"
+      ]
+    },
+    "q12_returns": {
+      "rows": 25,
+      "seconds": 0.586,
+      "columns": [
+        "ym",
+        "gross_revenue",
+        "returned_value",
+        "return_orders",
+        "return_rate_pct"
+      ]
+    },
+    "q13_affinity": {
+      "rows": 25,
+      "seconds": 36.007,
+      "columns": [
+        "product_a",
+        "product_a_name",
+        "product_b",
+        "product_b_name",
+        "invoices_together"
+      ]
+    }
+  },
+  "headline": {
+    "raw_rows": 1067371,
+    "clean_rows": 1036877,
+    "duplicate_rows_removed": 34337,
+    "revenue_total": 20108995.4,
+    "orders": 39516,
+    "customers": 5852,
+    "avg_order_value": 508.88,
+    "months": 25,
+    "first_month": "2009-12",
+    "last_month": "2011-12",
+    "peak_month": "2011-11",
+    "peak_month_revenue": 1457742.24,
+    "lowest_month": "2011-02",
+    "lowest_month_revenue": 508869.75,
+    "top20_customer_share_pct": 19.0,
+    "countries": 43,
+    "products": 4878
+  },
+  "total_seconds": 49.3
+}

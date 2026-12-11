@@ -1,0 +1,13 @@
+check_name,value
+raw rows,1067371
+duplicate raw rows,32909
+missing customer_id,243007
+missing description,4382
+cancellation lines,19494
+non-product lines,6093
+zero or negative price,6207
+zero or negative quantity,22950
+distinct invoices,53628
+distinct customers,5942
+distinct products,5243
+countries,43
